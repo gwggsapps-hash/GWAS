@@ -5,4 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: { host: true, port: 5173 },
   build: { outDir: "dist", sourcemap: false },
+  optimizeDeps: {
+    include: ["xlsx", "papaparse", "recharts", "lucide-react"],
+  },
 });
